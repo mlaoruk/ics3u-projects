@@ -1,4 +1,4 @@
-# ICS3U Python Projects
+# ICS3U Projects
 
 ![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)
 ![Pygame](https://img.shields.io/badge/Pygame-2.x-008000?logo=python&logoColor=white)
@@ -9,14 +9,14 @@
 
 ## Overview
 
-A structured archive of Python coursework progressing from foundational console utilities and branching text adventures to modular multi-file architecture and 2D graphics, animations, and interactive physics/collision demos built with Pygame.
+A structured archive of Python coursework progressing from foundational console utilities and branching text adventures to modular multi-file architecture and 2D graphics, animations, and interactive collision demos built with Pygame.
 
 ## Key Features
 
 ### `Basics/` — Console Applications & Core Python
-* **Haunted House Adventure (`Adventure.py` & `AdventureObjects.py`):** An 11-room navigable haunted house text adventure (`n`/`e`/`s`/`w` and `escape`) with a hidden trapdoor puzzle (`run` in the storage room) that unlocks a secret achievement. Implemented twice: first using a 2D adjacency list (`Adventure.py`) and later refactored into an object-oriented `Room` class (`AdventureObjects.py`).
-* **Choose Your Own Adventure (`CYOA.py`):** Branching narrative game with 3 primary paths (alleyway, abandoned library, rusted metal door), 6 distinct outcomes, and a hidden cheat-code secret ending.
-* **Golf Score Tracker (`GolfScoresMark.py`, `GolfScoresMarkOld.py`, `test.py`):** Par-relative golf scorecard (`bogey`, `par`, `birdie`, `eagle`) with `try/except` numeric input validation and custom hole counts. Includes the final two-player version with winner/tie evaluation (`GolfScoresMark.py`), an earlier single-player version (`GolfScoresMarkOld.py`), and a duplicate testing copy of the two-player script (`test.py`).
+* **Haunted House Adventure (`Adventure.py` & `AdventureObjects.py`):** An 11-room navigable haunted house text adventure (`n`/`e`/`s`/`w` and `escape`/`esc`) with a hidden trapdoor command (`run` in the storage room) that unlocks a secret achievement. Implemented twice: first using a 2D adjacency list (`Adventure.py`) and later refactored into an object-oriented `Room` class (`AdventureObjects.py`).
+* **Choose Your Own Adventure (`CYOA.py`):** Branching narrative game with 3 primary paths (alleyway, abandoned library, rusted metal door), 6 distinct endings, and a hidden secret code/number ending.
+* **Golf Score Tracker (`GolfScoresMark.py`, `GolfScoresMarkOld.py`, `test.py`):** Par-relative golf scorecard (`bogey`, `par`, `birdie`, `eagle`) with `try/except` numeric input validation and custom hole counts. Includes the final two-player version with winner/tie evaluation (`GolfScoresMark.py`), an earlier single-player draft (`GolfScoresMarkOld.py`), and a working copy of the two-player script (`test.py`).
 * **Password Generator (`PasswordGenerator.py`):** Generates three password suggestions from user inputs using string slicing, case manipulation, string reversal, tuple joining, and randomized component selection.
 * **Bill Splitter (`SplitTheBill.py`):** Calculates tax, tip, combined subtotal, and rounded per-person share from user-entered percentages.
 * **Mad Libs (`MadLibs.py`):** Interactive story generator with timed pauses (`time.sleep`) and randomized twists (`random.choice`).
@@ -30,7 +30,7 @@ A structured archive of Python coursework progressing from foundational console 
 * **Legacy Subprograms (`unused and old subprogram/`):** Preserves the earlier numeric-month implementation (`findBirthdate.py` accepting `YYYY/MM/DD` input and `determineZodiac.py` matching integer months 1–12), along with an archived `old/` subfolder.
 
 ### `Graphics/` — 2D Graphics, Animation & Interactive Pygame
-* **Interactive Car & Sun Sandbox (`ControlMark/main.py`):** Interactive 1000×800 Pygame scene with background music and explosion SFX (`pygame.mixer`), keyboard-controlled car movement (`Left`/`Right` arrows with screen boundary clamping), mouse-tracking sun physics, animated flying birds, and `pygame.Rect` collision detection triggering concentric-circle explosions.
+* **Interactive Car & Sun Sandbox (`ControlMark/main.py`):** Interactive 1000×800 Pygame scene with background music and explosion SFX (`pygame.mixer`), keyboard-controlled car movement (`Left`/`Right` arrows with screen-boundary clamping), mouse-tracking sun physics, animated flying birds, and collision detection triggering concentric-circle explosions.
 * **Crazy Shapes OOP Simulation (`Classes.py`):** Instantiates 1,000 `Rectangle` and 1,000 `Ellipse` objects (2,000 total) with randomized positions, dimensions, RGB colors, and velocities that bounce off window boundaries at 60 FPS.
 * **Collision Animation (`Animation.py`):** 60 FPS animated sequence depicting a reversing car colliding with a character, triggering a multi-layered explosion over a procedurally generated sky gradient and grass foreground.
 * **Vector Scene (`CreateAPicture.py`):** Static Pygame composition built with primitive shapes (`polygon`, `rect`, `circle`, `ellipse`, `line`, `arc`).
@@ -42,7 +42,7 @@ A structured archive of Python coursework progressing from foundational console 
 * **Standard Library Modules:** `random`, `time`, `os`
 
 ```text
-ics3u-python-projects/
+ics3u-projects/
 ├── Basics/
 │   ├── Adventure.py              # List-based haunted house adventure
 │   ├── AdventureObjects.py       # OOP Room-class haunted house adventure
@@ -78,8 +78,8 @@ ics3u-python-projects/
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/](https://github.com/)<your-username>/ics3u-python-projects.git
-   cd ics3u-python-projects
+   git clone [https://github.com/mlaoruk/ics3u-projects.git](https://github.com/mlaoruk/ics3u-projects.git)
+   cd ics3u-projects
    ```
 
 2. **Install Pygame** *(only required for the `Graphics/` projects)*:
